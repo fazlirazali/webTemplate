@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NatureVista Park</title>
+    
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- ============================================ -->
+    <!-- NAVIGATION (COMMON AREA)-->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="#" style="color: white;"><b>NatureVista Park</b></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#home" style="color: white;">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#attractions" style="color: white;">Attractions</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact" style="color: white;">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ============================================ -->
+        <!-- MEMBER 1: HOMEPAGE SECTION                   -->
+        <!-- Responsibility: Hero section, Intro, Image   -->
+        <!-- ============================================ -->
+<section id="home"> <!-- TODO (Member 1): 1. Create a Hero Section with a welcome message. 2. Add a featured image. 3. Use Bootstrap Grid (row/col) to align text and image. --> 
+	<header id="home" class="hero d-flex align-items-center text-center text-white" style="background: url('https://images8.alphacoders.com/569/thumb-1920-569822.jpg') no-repeat center center/cover; height: 70vh;"> 
+		<div class="container"> 
+			<h1 class="display-4 fw-bold">Welcome to NatureVista Park</h1> 
+			<p class="lead">Experience the perfect blend of mountain views and lakeside tranquility at NatureVista</p> 
+		</div> 
+	</header> 
+</section>
+
+        <!-- ============================================ -->
+        <!-- MEMBER 2: ATTRACTIONS SECTION                -->
+        <!-- Responsibility: Cards/Table, Facilities      -->
+        <!-- ============================================ -->
+        <section id="attractions" class="bg-light">
+            <div class="container py-5">
+                <h1 class="text-center mb-4">Main Attractions</h1>
+                <!-- 
+                    TODO (Member 2): 
+                    1. Create a section title (e.g., "Main Attractions").
+                    2. Use Bootstrap Cards to display at least 3 attractions.
+                    3. Create a Table to list facilities and hours.
+                -->
+                   <!--first part--> 
+
+                <div class="row g-4">
+                    
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow">
+                                <img src="https://images.squarespace-cdn.com/content/v1/5e57fcf97c891d5974e435d8/1594069096050-OH6NAYJ81898RWG9CTML/Zingaro+5.jpg?format=1000w" class="card-img-top" alt="zingaro">
+                            <div class="card-body">
+                                <h5 class="card-title">Lo Zingaro Nature Reserve, Sicily, Italy</h5>
+                                <p class="card-text">Lo Zingaro Nature Reserve is a great rustic adventure that isn’t too strenuous and pays off in the form of multiple crystal clear beaches with cool waters to provide relief from the sweltering Sicilian sun.</p>
+                                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#zingaroModal">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--first part Modal-->
+                    <div class="modal fade" id="zingaroModal" tabindex="-1" aria-labelledby="zingaroModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+              
+              <div class="modal-header">
+                <h5 class="modal-title" id="zingaroModalLabel">Lo Zingaro Nature Reserve, Sicily, Italy</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+              
+              <div class="modal-body">
+                <img src="https://www.wishsicily.com/storage/site-pages/imported/10_zingaro_nature_reserve.jpg" alt="Lo Zingaro" class="img-fluid rounded mb-3">
+                <h6>Primary Activities</h6>
+                <ul>
+                  <li>Mountain hiking and trail exploration</li>
+                  <li>Beach relaxation and water activities</li>
+                  <li>Wildlife observation and photography</li>
+                  <li>Nature conservation and environmental education</li>
+                </ul>
+                <h6>Key Landmarks</h6>
+                <ul>
+                    <li><b>The Seven Coves (Calas)</b>: From South to North, these include:</li>
+                        <ul>
+                            <li><b>Cala Capreria</b>: The most accessible from the south entrance (20-minute walk)</li>
+                            <li><b>Cala del Varo</b>: Primarily reachable by sea</li>
+                            <li><b>Cala dell'Uzzo & Cala Tonnarella dell'Uzzo</b>: The largest and northernmost beaches, famous for their white pebbles</li>
+                        </ul>
+                </ul>
+
+                <h6>Facilities & Museums</h6>
+                <ul>
+                    <li><b>Naturalistic Museum</b>:Located near the South entrance, providing an overview of the park’s flora (like the symbolic Dwarf Palm) and fauna (including Bonelli’s eagles)</li>
+                    <li><b>Museum of Maritime Activities</b>:Housed in an old tuna-processing building, it showcases traditional fishing tools and history</li>
+                    <li><b>Museum of Weaving</b>:Dedicated to the traditional art of weaving plant fibers (giummara and disa) into baskets and mats</li>
+                </ul>
+
+              </div>
+
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+                    <!--2nd part-->
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow">
+                                <img src="https://images.squarespace-cdn.com/content/v1/5e57fcf97c891d5974e435d8/1594073444824-FFB7MLDGCL3NGAI89EDZ/gullfoss+6.jpg?format=1000w" class="card-img-top" alt="Golden Circle">
+                            <div class="card-body">
+                                <h5 class="card-title">Golden Circle, Iceland</h5>
+                                <p class="card-text">Iceland’s famed Golden Circle consists of three main attractions: Gullfoss, Thingvellir National Park, and Haukadalur. It’s a bit touristy but it’s a must-see if you’re visiting Iceland</p>
+                                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#goldenModal">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--2nd part Modal-->
+
+                    <div class="modal fade" id="goldenModal" tabindex="-1" aria-labelledby="goldenModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+              
+              <div class="modal-header">
+                <h5 class="modal-title" id="goldenModalLabel">Golden Circle, Iceland</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+              
+              <div class="modal-body">
+                <img src="https://www.findingtheuniverse.com/wp-content/uploads/2018/08/Rainbow-over-Gulfoss-Iceland_by_Laurence-Norah.jpg" alt="Golden Circle" class="img-fluid rounded mb-3">
+                <h6>Primary Activities</h6>
+                <ul>
+                  <li><b>Sightseeing and Photography</b>:The route is designed for a self-drive or guided tour experience, with well-maintained paths at every major stop</li>
+                  <li><b>Geothermal Bathing</b>:Relaxing in natural hot springs and heated pools is a staple of the route</li>
+                  <li><b>Snorkeling and Diving</b>:At the Silfra Fissure, visitors can swim between the North American and Eurasian tectonic plates in crystal-clear glacial water</li>
+                </ul>
+                <h6>Key Landmarks</h6>
+                <ul>
+                    <li><b>Þingvellir (Thingvellir) National Park</b>:A UNESCO World Heritage site where the Alþingi (the world's oldest surviving parliament) was founded in 930 AD. Geologically, it is a rift valley where the tectonic plates are pulling apart</li>
+                    <li><b>Gullfoss (Golden Falls)</b>:A massive, two-tiered waterfall where the Hvítá River plunges into a deep canyon. It is particularly striking in winter when partially frozen</li>
+                    <li><b>Kerið (Kerid) Crater</b>A 3,000-year-old volcanic crater lake known for its vivid red volcanic rock walls and deep turquoise water</li>
+                </ul>
+
+                <h6>Key Landmarks</h6>
+                <ul>
+                    <li><b>The Secret Lagoon (Gamla Laugin)</b>:Located in the village of Flúðir, this is the oldest natural swimming pool in Iceland, featuring its own small bubbling geyser</li>
+                    <li><b>Laugarvatn Fontana</b>:A geothermal spa where you can experience "Rye Bread Hiking"—watching bread being dug up after being baked in the hot black sand</li>
+                    <li><b>Skálholt</b>:A historic site that served as the seat of the Icelandic bishops for centuries, featuring a beautiful cathedral and archaeological remains</li>
+                </ul>
+
+              </div>
+
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+                <!--3rd part-->
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow">
+                                <img src="https://www.usnews.com/object/image/00000162-f3a3-d0d5-a57f-fbf388bd0000/14-mount-desert-island-maine.jpg?update-time=1745871713924&size=responsive970" class="card-img-top" alt="Mount Desert Island">
+                            <div class="card-body">
+                                <h5 class="card-title">Mount Desert Island: Maine</h5>
+                                <p class="card-text">Mount Desert Island (MDI) is the largest island off the coast of Maine and home to the majority of Acadia National Park. It is a landscape defined by rugged pink granite shorelines, deep glacial lakes, and the only "fjord" on the U.S. Atlantic coast (Somes Sound)</p>
+                                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mountDesertModal">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+                    <!--3rd part Modal-->
+
+                    <div class="modal fade" id="mountDesertModal" tabindex="-1" aria-labelledby="mountDesertModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+              
+              <div class="modal-header">
+                <h5 class="modal-title" id="mountDesertModalLabel">Mount Desert Island, Maine</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+              
+              <div class="modal-body">
+                <img src="https://www.visitmaine.net/wp-content/uploads/2023/05/Mount-Desert-Island-emilydiercksphotography.jpg" alt="Mount Desert Island" class="img-fluid rounded mb-3">
+                <h6>Primary Activities</h6>
+                <ul>
+                  <li><b>Hiking</b>:With over 150 miles of trails, options range from easy forest walks to adrenaline-pumping climbs</li>
+                  <li><b>Cycling the Carriage Roads</b>:Explore 45 miles of car-free, broken-stone roads gifted by John D. Rockefeller Jr. They feature 16 hand-laid stone bridges and offer a peaceful way to see the island's interior</li>
+                  <li><b>Water Adventures</b>:Sea kayaking in Frenchman Bay or paddling the calmer waters of Long Pond</li>
+                </ul>
+                <h6>Key Landmarks</h6>
+                <ul>
+                    <li><b>Cadillac Mountain</b>:A UNESCO World Heritage site where the Alþingi (the world's oldest surviving parliament) was founded in 930 AD. Geologically, it is a rift valley where the tectonic plates are pulling apart</li>
+                    <li><b>Jordan Pond</b>:A stunningly clear glacial lake framed by the "Bubbles" (two iconic rounded mountains)</li>
+                    <li><b>Bass Harbor Head Light</b>:One of the most photographed lighthouses in New England, perched precariously on the island's southwestern "quiet side."</li>
+                </ul>
+
+                <h6>Facilities & Notable Stops</h6>
+                <ul>
+                    <li><b>Jordan Pond House</b>:A historic restaurant operating since the late 1800s, famous for serving popovers and tea on the lawn overlooking the pond</li>
+                    <li><b>Abbe Museum</b>:Located in both downtown Bar Harbor and at Sieur de Monts, it is dedicated to the history and culture of Maine's Native people, the <b>Wabanaki</b></li>
+                    <li><b>Wild Gardens of Acadia</b>:A volunteer-run garden at Sieur de Monts showcasing over 300 native plant species labeled by habitat</li>
+                </ul>
+
+              </div>
+
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+            
+        </section>
+
+        <!-- ============================================ -->
+        <!-- MEMBER 3: CONTACT SECTION                    -->
+        <!-- Responsibility: Form, Validation             -->
+        <!-- ============================================ -->
+        <section id="contact">
+            <div class="container py-5">
+                <!-- 
+                    TODO (Member 3): 
+                    1. Create a Contact Form (Name, Email, Message).
+                    2. Use Bootstrap form classes (form-control, form-label).
+                    3. Add a Submit button.
+                -->
+                <div class="alert alert-success text-center">
+                    <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Questions</label>
+              <textarea id="message" rows="4" class="form-control" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================ -->
+    <!-- FOOTER (COMMON AREA)                         -->
+    <!-- ============================================ -->
+    <footer class="mt-auto">
+        <div class="container text-center py-3 bg-dark text-white">
+            <p class="mb-0">&copy; 2024 NatureVista Park | All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
